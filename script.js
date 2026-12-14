@@ -139,6 +139,21 @@
       type: "exclamatory",
       why: "It starts with 'How' and expresses admiration.",
     },
+    {
+      text: "My brother plays football every Sunday.",
+      type: "declarative",
+      why: "This sentence gives information or states a fact about my brother.",
+    },
+    {
+      text: "Please close the door quietly.",
+      type: "imperative",
+      why: "This sentence gives a command or request to someone.",
+    },
+    {
+      text: "Where did you put my book?",
+      type: "interrogative",
+      why: "This sentence asks a question and ends with a question mark.",
+    },
   ];
 
   var BADGES = {
